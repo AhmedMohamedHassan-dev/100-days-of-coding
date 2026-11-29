@@ -11,8 +11,6 @@ const products= [
 
 // console.log(products)
 
-
-
 const getProductName=products.map(nam=>{
     return nam.name
 })
