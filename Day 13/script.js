@@ -19,11 +19,11 @@
 // const div= document.querySelector('div')
 const span= document.getElementById('hi')
 
-// span.remove()
+span.remove()
 
 console.log(span.setAttribute('id', 'faarah'))
-// const newID=document.getElementById('faarah')
-// newID.remove()
+const newID=document.getElementById('faarah')
+newID.remove()
 span.removeAttribute('style')
 
 const dataIn= document.getElementById('dataIN')
